@@ -1,0 +1,4 @@
+# Max time between the pearl and the wind charge (ms)
+window-ms: 600
+# How far behind the pearl the charge bursts
+offset: 0.4

@@ -1,0 +1,4 @@
+name: KnightCatch
+version: '1.0'
+main: me.knight.catcher.KnightCatch
+api-version: '1.21.11'
